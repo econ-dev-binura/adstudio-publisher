@@ -120,6 +120,31 @@
             <script defer src="//d3cd4pqcv9phkz.cloudfront.ne/revive/www/delivery/asyncjs.php"></script>
         </div>
 
+        <!-- Publisher banner test (data-adstudio-popup, APRFD-120) -->
+        <!-- TC1: marked image, should open TruePass -->
+        <div class="ad-slot">
+            <div class="ad-label">Test TC1 – marked image (opens TruePass)</div>
+            <img src="https://placehold.co/728x90/e4002b/ffffff?text=Marked+image+-+opens+TruePass" alt="TC1 marked image" data-adstudio-popup style="cursor:pointer; max-width:100%;">
+        </div>
+ 
+        <!-- TC2: marked link around an image, should open TruePass and NOT go to about.html -->
+        <div class="ad-slot">
+            <div class="ad-label">Test TC2 – marked link (opens TruePass, not about.html)</div>
+            <a href="about.html" data-adstudio-popup>
+                <img src="https://placehold.co/728x90/1d4ed8/ffffff?text=Marked+link+-+opens+TruePass" alt="TC2 marked link" style="max-width:100%;">
+            </a>
+        </div>
+ 
+        <!-- TC3: unmarked control, should go to about.html as usual -->
+        <div class="ad-slot">
+            <div class="ad-label">Test TC3 – normal banner (goes to about.html)</div>
+            <a href="about.html">
+                <img src="https://placehold.co/728x90/475569/ffffff?text=Normal+banner+-+goes+to+about.html" alt="TC3 normal banner" style="max-width:100%;">
+            </a>
+        </div>
+ 
+ 
+
         <article class="post-card">
             <h2><a href="post-18.html">Why "Just Relax" Doesn't Work, and What Does</a></h2>
             <div class="meta">Mind &amp; Emotions &middot; July 11, 2026</div>
